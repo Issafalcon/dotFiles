@@ -1,0 +1,12 @@
+name: vextab
+icon: ""
+description: VexTab/VexFlow CLI (vextab2svg) to render guitar tab and notation to SVG
+category: Utility
+website: "https://vexflow.com/vextab/"
+repo: "https://github.com/0xfe/vextab"
+dependencies:
+  - node
+stow_enabled: false
+estimated_time: 1m
+estimated_size: 80MB
+check_command: vextab2svg --help

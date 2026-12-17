@@ -1,0 +1,9 @@
+^/README.*
+^/LICENSE.*
+^/COPYING
+
+# Files that should remain local
+install.sh
+uninstall.sh
+module.yaml
+vextab2svg.mjs
